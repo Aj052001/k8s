@@ -1,0 +1,8 @@
+kind : ConfigMap
+apiVersion : v1
+metadata :
+ name : mysql-configmap-data
+ namespace : mysql
+data:
+  MYSQL_DATABASE : ajay
+ 
